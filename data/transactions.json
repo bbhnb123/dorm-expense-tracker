@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "date": "2024-09-03",
+    "time": "00:00",
+    "desc": "其他",
+    "amount": -15.7,
+    "balance": 485.8,
+    "category": "支出"
+  },
+  {
+    "id": 2,
+    "date": "2024-09-06",
+    "time": "00:00",
+    "desc": "洗碗布",
+    "amount": -5.0,
+    "balance": 480.8,
+    "category": "支出"
+  },
+  {
+    "id": 3,
+    "date": "2024-09-07",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 380.8,
+    "category": "支出"
+  },
+  {
+    "id": 4,
+    "date": "2024-09-18",
+    "time": "00:00",
+    "desc": "蓝月亮",
+    "amount": -36.0,
+    "balance": 344.8,
+    "category": "支出"
+  },
+  {
+    "id": 5,
+    "date": "2024-09-25",
+    "time": "00:00",
+    "desc": "垃圾铲",
+    "amount": -10.0,
+    "balance": 334.8,
+    "category": "支出"
+  },
+  {
+    "id": 6,
+    "date": "2024-09-26",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 234.8,
+    "category": "支出"
+  },
+  {
+    "id": 7,
+    "date": "2024-09-27",
+    "time": "00:00",
+    "desc": "桶装水",
+    "amount": -15.7,
+    "balance": 219.1,
+    "category": "支出"
+  },
+  {
+    "id": 8,
+    "date": "2024-10-07",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 119.1,
+    "category": "支出"
+  },
+  {
+    "id": 9,
+    "date": "2024-10-08",
+    "time": "00:00",
+    "desc": "桶装水",
+    "amount": -15.7,
+    "balance": 103.4,
+    "category": "支出"
+  },
+  {
+    "id": 10,
+    "date": "2024-10-10",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 3.4,
+    "category": "支出"
+  },
+  {
+    "id": 11,
+    "date": "2024-10-16",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -96.6,
+    "category": "支出"
+  },
+  {
+    "id": 12,
+    "date": "2024-10-23",
+    "time": "00:00",
+    "desc": "立白",
+    "amount": -26.0,
+    "balance": -122.6,
+    "category": "支出"
+  },
+  {
+    "id": 13,
+    "date": "2024-10-23",
+    "time": "00:00",
+    "desc": "收钱",
+    "amount": 800.0,
+    "balance": 677.4,
+    "category": "收入"
+  },
+  {
+    "id": 14,
+    "date": "2024-10-26",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 661.7,
+    "category": "支出"
+  },
+  {
+    "id": 15,
+    "date": "2024-10-28",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 561.7,
+    "category": "支出"
+  },
+  {
+    "id": 16,
+    "date": "2024-10-29",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 461.7,
+    "category": "支出"
+  },
+  {
+    "id": 17,
+    "date": "2024-11-05",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 446.0,
+    "category": "支出"
+  },
+  {
+    "id": 18,
+    "date": "2024-11-11",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 430.3,
+    "category": "支出"
+  },
+  {
+    "id": 19,
+    "date": "2024-11-11",
+    "time": "00:00",
+    "desc": "洗衣液",
+    "amount": -50.32,
+    "balance": 379.98,
+    "category": "支出"
+  },
+  {
+    "id": 20,
+    "date": "2024-11-13",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 279.98,
+    "category": "支出"
+  },
+  {
+    "id": 21,
+    "date": "2024-11-18",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 179.98,
+    "category": "支出"
+  },
+  {
+    "id": 22,
+    "date": "2024-11-19",
+    "time": "00:00",
+    "desc": "15.7订水",
+    "amount": -15.7,
+    "balance": 164.28,
+    "category": "支出"
+  },
+  {
+    "id": 23,
+    "date": "2024-12-02",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 148.58,
+    "category": "支出"
+  },
+  {
+    "id": 24,
+    "date": "2024-12-10",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 48.58,
+    "category": "支出"
+  },
+  {
+    "id": 25,
+    "date": "2024-12-10",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 32.88,
+    "category": "支出"
+  },
+  {
+    "id": 26,
+    "date": "2024-12-21",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 17.18,
+    "category": "支出"
+  },
+  {
+    "id": 27,
+    "date": "2024-12-30",
+    "time": "00:00",
+    "desc": "＋400",
+    "amount": 400.0,
+    "balance": 417.18,
+    "category": "收入"
+  },
+  {
+    "id": 28,
+    "date": "2024-12-30",
+    "time": "00:00",
+    "desc": "水电费",
+    "amount": -150.0,
+    "balance": 267.18,
+    "category": "支出"
+  },
+  {
+    "id": 29,
+    "date": "2025-01-03",
+    "time": "00:00",
+    "desc": "洁厕灵",
+    "amount": -4.0,
+    "balance": 263.18,
+    "category": "支出"
+  },
+  {
+    "id": 30,
+    "date": "2025-01-03",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 247.48,
+    "category": "支出"
+  },
+  {
+    "id": 31,
+    "date": "2025-03-11",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 231.78,
+    "category": "支出"
+  },
+  {
+    "id": 32,
+    "date": "2025-03-11",
+    "time": "00:00",
+    "desc": "水电",
+    "amount": -180.0,
+    "balance": 51.78,
+    "category": "支出"
+  },
+  {
+    "id": 33,
+    "date": "2025-03-20",
+    "time": "00:00",
+    "desc": "洗衣机",
+    "amount": -590.2,
+    "balance": -538.42,
+    "category": "支出"
+  },
+  {
+    "id": 34,
+    "date": "2025-03-20",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": -554.12,
+    "category": "支出"
+  },
+  {
+    "id": 35,
+    "date": "2025-03-26",
+    "time": "00:00",
+    "desc": "收钱＋800",
+    "amount": 800.0,
+    "balance": 245.88,
+    "category": "收入"
+  },
+  {
+    "id": 36,
+    "date": "2025-03-27",
+    "time": "00:00",
+    "desc": "充电",
+    "amount": -150.0,
+    "balance": 95.88,
+    "category": "支出"
+  },
+  {
+    "id": 38,
+    "date": "2025-04-09",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 80.18,
+    "category": "支出"
+  },
+  {
+    "id": 40,
+    "date": "2025-04-10",
+    "time": "00:00",
+    "desc": "收钱",
+    "amount": 800.0,
+    "balance": 880.18,
+    "category": "收入"
+  },
+  {
+    "id": 37,
+    "date": "2025-04-11",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 780.18,
+    "category": "支出"
+  },
+  {
+    "id": 39,
+    "date": "2025-04-19",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 764.48,
+    "category": "支出"
+  },
+  {
+    "id": 41,
+    "date": "2025-04-30",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 664.48,
+    "category": "支出"
+  },
+  {
+    "id": 42,
+    "date": "2025-04-30",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 648.78,
+    "category": "支出"
+  },
+  {
+    "id": 43,
+    "date": "2025-05-08",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 548.78,
+    "category": "支出"
+  },
+  {
+    "id": 44,
+    "date": "2025-05-08",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 448.78,
+    "category": "支出"
+  },
+  {
+    "id": 45,
+    "date": "2025-05-17",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 348.78,
+    "category": "支出"
+  },
+  {
+    "id": 46,
+    "date": "2025-05-26",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 248.78,
+    "category": "支出"
+  },
+  {
+    "id": 47,
+    "date": "2025-05-26",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": 148.78,
+    "category": "支出"
+  },
+  {
+    "id": 48,
+    "date": "2025-05-26",
+    "time": "00:00",
+    "desc": "水费",
+    "amount": -80.0,
+    "balance": 68.78,
+    "category": "支出"
+  },
+  {
+    "id": 49,
+    "date": "2025-05-29",
+    "time": "00:00",
+    "desc": "洁厕灵",
+    "amount": -6.0,
+    "balance": 62.78,
+    "category": "支出"
+  },
+  {
+    "id": 50,
+    "date": "2025-06-03",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -37.22,
+    "category": "支出"
+  },
+  {
+    "id": 51,
+    "date": "2025-06-04",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": -52.92,
+    "category": "支出"
+  },
+  {
+    "id": 52,
+    "date": "2025-06-12",
+    "time": "00:00",
+    "desc": "收钱",
+    "amount": 400.0,
+    "balance": 347.08,
+    "category": "收入"
+  },
+  {
+    "id": 53,
+    "date": "2025-06-12",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 247.08,
+    "category": "支出"
+  },
+  {
+    "id": 54,
+    "date": "2025-06-20",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 147.08,
+    "category": "支出"
+  },
+  {
+    "id": 55,
+    "date": "2025-06-24",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 131.38,
+    "category": "支出"
+  },
+  {
+    "id": 56,
+    "date": "2025-06-28",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 31.38,
+    "category": "支出"
+  },
+  {
+    "id": 57,
+    "date": "2025-07-01",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 15.68,
+    "category": "支出"
+  },
+  {
+    "id": 58,
+    "date": "2025-07-06",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -84.32,
+    "category": "支出"
+  },
+  {
+    "id": 59,
+    "date": "2025-07-07",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": -184.32,
+    "category": "支出"
+  },
+  {
+    "id": 63,
+    "date": "2025-08-30",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": -200.02,
+    "category": "支出"
+  },
+  {
+    "id": 62,
+    "date": "2025-09-02",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -300.02,
+    "category": "支出"
+  },
+  {
+    "id": 61,
+    "date": "2025-09-05",
+    "time": "00:00",
+    "desc": "电费",
+    "amount": -100.0,
+    "balance": -400.02,
+    "category": "支出"
+  },
+  {
+    "id": 60,
+    "date": "2025-09-06",
+    "time": "00:00",
+    "desc": "收钱＋800",
+    "amount": 984.32,
+    "balance": 584.3,
+    "category": "收入"
+  },
+  {
+    "id": 64,
+    "date": "2025-09-08",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 568.6,
+    "category": "支出"
+  },
+  {
+    "id": 65,
+    "date": "2025-09-10",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 468.6,
+    "category": "支出"
+  },
+  {
+    "id": 66,
+    "date": "2025-09-15",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 452.9,
+    "category": "支出"
+  },
+  {
+    "id": 67,
+    "date": "2025-09-19",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 352.9,
+    "category": "支出"
+  },
+  {
+    "id": 68,
+    "date": "2025-09-22",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 337.2,
+    "category": "支出"
+  },
+  {
+    "id": 69,
+    "date": "2025-09-26",
+    "time": "00:00",
+    "desc": "充电",
+    "amount": -200.0,
+    "balance": 137.2,
+    "category": "支出"
+  },
+  {
+    "id": 70,
+    "date": "2025-09-29",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 37.2,
+    "category": "支出"
+  },
+  {
+    "id": 71,
+    "date": "2025-10-08",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 21.5,
+    "category": "支出"
+  },
+  {
+    "id": 72,
+    "date": "2025-10-09",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -78.5,
+    "category": "支出"
+  },
+  {
+    "id": 73,
+    "date": "2025-10-10",
+    "time": "00:00",
+    "desc": "收钱",
+    "amount": 800.0,
+    "balance": 721.5,
+    "category": "收入"
+  },
+  {
+    "id": 74,
+    "date": "2025-10-18",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 621.5,
+    "category": "支出"
+  },
+  {
+    "id": 75,
+    "date": "2025-10-23",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 605.8,
+    "category": "支出"
+  },
+  {
+    "id": 76,
+    "date": "2025-11-02",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 590.1,
+    "category": "支出"
+  },
+  {
+    "id": 77,
+    "date": "2025-11-04",
+    "time": "00:00",
+    "desc": "充电",
+    "amount": -200.0,
+    "balance": 390.1,
+    "category": "支出"
+  },
+  {
+    "id": 78,
+    "date": "2025-11-12",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 374.4,
+    "category": "支出"
+  },
+  {
+    "id": 79,
+    "date": "2025-11-19",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 358.7,
+    "category": "支出"
+  },
+  {
+    "id": 80,
+    "date": "2025-11-27",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 343.0,
+    "category": "支出"
+  },
+  {
+    "id": 81,
+    "date": "2025-12-08",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 327.3,
+    "category": "支出"
+  },
+  {
+    "id": 82,
+    "date": "2025-12-16",
+    "time": "00:00",
+    "desc": "水电",
+    "amount": -149.0,
+    "balance": 178.3,
+    "category": "支出"
+  },
+  {
+    "id": 83,
+    "date": "2025-12-17",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 162.6,
+    "category": "支出"
+  },
+  {
+    "id": 84,
+    "date": "2026-01-02",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 146.9,
+    "category": "支出"
+  },
+  {
+    "id": 85,
+    "date": "2026-01-10",
+    "time": "00:00",
+    "desc": "充电",
+    "amount": -50.0,
+    "balance": 96.9,
+    "category": "支出"
+  },
+  {
+    "id": 87,
+    "date": "2026-02-27",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 81.2,
+    "category": "支出"
+  },
+  {
+    "id": 86,
+    "date": "2026-03-01",
+    "time": "00:00",
+    "desc": "充钱",
+    "amount": 703.1,
+    "balance": 784.3,
+    "category": "收入"
+  },
+  {
+    "id": 91,
+    "date": "2026-03-06",
+    "time": "00:00",
+    "desc": "电",
+    "amount": -200.0,
+    "balance": 584.3,
+    "category": "支出"
+  },
+  {
+    "id": 88,
+    "date": "2026-03-08",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 568.6,
+    "category": "支出"
+  },
+  {
+    "id": 89,
+    "date": "2026-03-20",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 468.6,
+    "category": "支出"
+  },
+  {
+    "id": 90,
+    "date": "2026-03-22",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 452.9,
+    "category": "支出"
+  },
+  {
+    "id": 92,
+    "date": "2026-03-26",
+    "time": "00:00",
+    "desc": "洗衣液+纸巾",
+    "amount": -109.8,
+    "balance": 343.1,
+    "category": "支出"
+  },
+  {
+    "id": 93,
+    "date": "2026-03-31",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 243.1,
+    "category": "支出"
+  },
+  {
+    "id": 94,
+    "date": "2026-04-02",
+    "time": "00:00",
+    "desc": "其他",
+    "amount": -15.7,
+    "balance": 227.4,
+    "category": "支出"
+  },
+  {
+    "id": 95,
+    "date": "2026-04-09",
+    "time": "00:00",
+    "desc": "订水",
+    "amount": -15.7,
+    "balance": 211.7,
+    "category": "支出"
+  },
+  {
+    "id": 96,
+    "date": "2026-04-11",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": 111.7,
+    "category": "支出"
+  },
+  {
+    "id": 97,
+    "date": "2026-04-15",
+    "time": "00:00",
+    "desc": "充电（元哥代充）",
+    "amount": -200.0,
+    "balance": -88.3,
+    "category": "支出"
+  },
+  {
+    "id": 98,
+    "date": "2026-04-21",
+    "time": "00:00",
+    "desc": "空调",
+    "amount": -100.0,
+    "balance": -188.3,
+    "category": "支出"
+  },
+  {
+    "id": 99,
+    "date": "2026-04-22",
+    "time": "00:00",
+    "desc": "其他",
+    "amount": -15.7,
+    "balance": -204.0,
+    "category": "支出"
+  },
+  {
+    "id": 100,
+    "date": "2026-04-29",
+    "time": "00:00",
+    "desc": "收钱",
+    "amount": 800.0,
+    "balance": 596.0,
+    "category": "收入"
+  }
+]
